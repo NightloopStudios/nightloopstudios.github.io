@@ -6,7 +6,7 @@
   <title>Nightloop Studios — Mobile &amp; Web Games</title>
   <meta
     name="description"
-    content="Official developer page for Nightloop Studios. Explore Color Sort Master 3D and Block Puzzle, closed testing instructions, FAQs, YouTube gameplay clips, and official legal policies."
+    content="Official developer page for Nightloop Studios. Explore Color Sort Master 3D and Block Puzzle, gameplay highlights, closed testing instructions, FAQs, and official legal policies."
   />
   <style>
     :root {
@@ -183,6 +183,41 @@
       margin-top: 0.75rem;
     }
 
+    .card-link {
+      display: inline-block;
+      margin-top: 0.85rem;
+      color: #7dd3fc;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 0.85rem;
+    }
+
+    .feature-list li {
+      color: var(--muted);
+      font-size: 0.93rem;
+      padding-left: 1.1rem;
+      position: relative;
+    }
+
+    .feature-list li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+    }
+
+    .feature-list strong {
+      color: var(--text);
+    }
+
     .steps-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -335,6 +370,7 @@
       <div class="brand">Nightloop Studios</div>
       <nav>
         <a href="#games">Games</a>
+        <a href="#highlights">Highlights</a>
         <a href="#testing">Closed Testing</a>
         <a href="#faq">FAQ</a>
         <a href="https://nightloopstudios.github.io/color-sort-privacy/">Privacy Policy</a>
@@ -351,7 +387,7 @@
           designed for smooth gameplay, clear player privacy, and regular updates.
         </p>
         <div class="actions">
-          <a class="btn btn-primary" href="#games">Explore Our Games</a>
+          <a class="btn btn-primary" href="#highlights">Gameplay Highlights</a>
           <a class="btn btn-secondary" href="https://nightloopstudios.github.io/color-sort-privacy/">
             View Privacy Policy
           </a>
@@ -378,15 +414,49 @@
           <div class="card">
             <div class="game-header">
               <h3>Block Puzzle</h3>
-              <span class="status-alt">Puzzle Studio Title</span>
+              <span class="status-alt">Status: In Development / Preview</span>
             </div>
             <p style="color: var(--muted);">
               Place colorful block shapes onto the grid, clear full rows and columns, chain
               combos, and chase high scores at your own pace.
             </p>
             <p class="meta">
-              Genre: Grid &amp; Block Logic Puzzle • Developer: Nightloop Studios
+              Version: <code>v1.0 (Pending confirmation)</code> • Package: <code>com.nightloopstudios.blockpuzzle</code>
             </p>
+            <a class="card-link" href="#contact">
+              Google Play Link: Coming soon (contact studio for updates) &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="highlights">
+        <h2 class="section-title">Key Features &amp; Gameplay Highlights</h2>
+        <div class="games-grid">
+          <div class="card">
+            <div class="game-header">
+              <h3>Color Sort Master 3D Highlights</h3>
+              <span class="status">3D Sorting</span>
+            </div>
+            <ul class="feature-list">
+              <li><strong>Layered 3D Tube Sorting:</strong> Arrange colored spheres and liquid layers cleanly into matching containers.</li>
+              <li><strong>3-Star &amp; Speed Pacing:</strong> Aim for spotless clears and beat tight countdown timers on higher stages.</li>
+              <li><strong>Optional Rewarded Assists:</strong> Use helpful boosts when a round gets tricky without mandatory account walls.</li>
+              <li><strong>Local Progress Saving:</strong> Pick up right where you left off with automatic local save state.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="game-header">
+              <h3>Block Puzzle Highlights</h3>
+              <span class="status-alt">Grid Logic</span>
+            </div>
+            <ul class="feature-list">
+              <li><strong>Intuitive Grid Placement:</strong> Fit varied block shapes onto the board with simple drag-and-drop controls.</li>
+              <li><strong>Multi-Line &amp; Combo Clears:</strong> Clear simultaneous rows and columns to stack score multipliers.</li>
+              <li><strong>Relaxed or High-Score Play:</strong> Focus on smart spatial planning with no complicated setup.</li>
+              <li><strong>Crisp Visual Feedback:</strong> Clear tile highlights and smooth line-clear animations keep every move readable.</li>
+            </ul>
           </div>
         </div>
       </section>
