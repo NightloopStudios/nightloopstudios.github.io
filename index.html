@@ -6,7 +6,7 @@
   <title>Nightloop Studios — Mobile &amp; Web Games</title>
   <meta
     name="description"
-    content="Official developer page for Nightloop Studios. Explore Color Sort Master 3D, closed testing updates, YouTube gameplay clips, and official legal policies."
+    content="Official developer page for Nightloop Studios. Explore Color Sort Master 3D and Block Puzzle, closed testing instructions, FAQs, YouTube gameplay clips, and official legal policies."
   />
   <style>
     :root {
@@ -24,6 +24,10 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -132,7 +136,13 @@
 
     .section-title {
       font-size: 1.4rem;
-      margin: 2.5rem 0 1.1rem;
+      margin: 2.75rem 0 1.1rem;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
     }
 
     .card {
@@ -159,10 +169,116 @@
       color: #c4b5fd;
     }
 
+    .status-alt {
+      font-size: 0.85rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+    }
+
     .meta {
       color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       margin-top: 0.75rem;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      padding: 1.2rem;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.8rem;
+      height: 1.8rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #7dd3fc;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .step-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .step-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .note-box {
+      margin-top: 1rem;
+      padding: 1rem 1.2rem;
+      border-radius: 0.85rem;
+      background: var(--surface-alt);
+      border: 1px solid rgba(192, 132, 252, 0.28);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .note-box strong {
+      color: var(--text);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      padding: 1rem 1.25rem;
+    }
+
+    details.faq-item summary {
+      cursor: pointer;
+      font-weight: 600;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+
+    details.faq-item p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
     }
 
     .grid {
@@ -219,6 +335,8 @@
       <div class="brand">Nightloop Studios</div>
       <nav>
         <a href="#games">Games</a>
+        <a href="#testing">Closed Testing</a>
+        <a href="#faq">FAQ</a>
         <a href="https://nightloopstudios.github.io/color-sort-privacy/">Privacy Policy</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -233,7 +351,7 @@
           designed for smooth gameplay, clear player privacy, and regular updates.
         </p>
         <div class="actions">
-          <a class="btn btn-primary" href="#games">Explore Color Sort Master 3D</a>
+          <a class="btn btn-primary" href="#games">Explore Our Games</a>
           <a class="btn btn-secondary" href="https://nightloopstudios.github.io/color-sort-privacy/">
             View Privacy Policy
           </a>
@@ -241,19 +359,125 @@
       </section>
 
       <section id="games">
-        <h2 class="section-title">Featured Game</h2>
-        <div class="card">
-          <div class="game-header">
-            <h3>Color Sort Master 3D</h3>
-            <span class="status">Closed Testing • v1.2</span>
+        <h2 class="section-title">Featured Games</h2>
+        <div class="games-grid">
+          <div class="card">
+            <div class="game-header">
+              <h3>Color Sort Master 3D</h3>
+              <span class="status">Closed Testing • v1.2</span>
+            </div>
+            <p style="color: var(--muted);">
+              Sort vibrant spheres and layered liquids into matching tubes across quick,
+              satisfying 3D puzzle levels with optional assists when the clock runs low.
+            </p>
+            <p class="meta">
+              Package: <code>com.nightloopstudios.colorsortmaster3d</code> • Build: v1.2 (versionCode 3)
+            </p>
           </div>
-          <p style="color: var(--muted);">
-            Sort vibrant spheres and layered liquids into matching tubes across quick,
-            satisfying 3D puzzle levels with optional assists when the clock runs low.
-          </p>
-          <p class="meta">
-            Package: <code>com.nightloopstudios.colorsortmaster3d</code> • Build: v1.2 (versionCode 3)
-          </p>
+
+          <div class="card">
+            <div class="game-header">
+              <h3>Block Puzzle</h3>
+              <span class="status-alt">Puzzle Studio Title</span>
+            </div>
+            <p style="color: var(--muted);">
+              Place colorful block shapes onto the grid, clear full rows and columns, chain
+              combos, and chase high scores at your own pace.
+            </p>
+            <p class="meta">
+              Genre: Grid &amp; Block Logic Puzzle • Developer: Nightloop Studios
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="testing">
+        <h2 class="section-title">Closed Testing Instructions</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Request Tester Access</h3>
+            <p>
+              Join our closed tester list or email
+              <a href="mailto:hk.nightloop@gmail.com" style="color: #7dd3fc; text-decoration: none;">hk.nightloop@gmail.com</a>
+              with your Google Play email address to be added to the approved testers group.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Opt In on Google Play</h3>
+            <p>
+              Open the closed testing opt-in link while signed into the exact same Google
+              account on your Android device and tap <strong>Become a tester</strong>.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Install or Update to v1.2</h3>
+            <p>
+              Follow the Google Play download link (or check <strong>Manage apps &amp; device</strong>)
+              to install <strong>Color Sort Master 3D v1.2</strong>.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">4</span>
+            <h3>Play &amp; Share Feedback</h3>
+            <p>
+              Test puzzle levels, timers, and optional rewarded assists, then send any bug
+              reports or suggestions directly to our team.
+            </p>
+          </div>
+        </div>
+        <div class="note-box">
+          <strong>Important:</strong> During Closed Testing, Google Play only grants download access to
+          approved tester accounts. Make sure the Google account active in your Play Store app matches
+          the email added to the tester list.
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Why do I see "App not available" when opening the test link?</summary>
+            <p>
+              This happens if you are not yet added to the approved closed-testing list or if your
+              browser/Play Store is signed into a different Google account. Switch to the approved
+              Google account or email us to request tester access.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Is Color Sort Master 3D available to everyone on Google Play yet?</summary>
+            <p>
+              Currently, build v1.2 is live in Closed Testing for selected testers while we verify
+              gameplay stability and ad performance prior to full Production rollout.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>How does Block Puzzle differ from Color Sort Master 3D?</summary>
+            <p>
+              <strong>Color Sort Master 3D</strong> focuses on sorting colorful spheres and layered
+              liquids into tubes, while <strong>Block Puzzle</strong> centers on fitting block shapes
+              onto a board to clear lines and build high-score combos.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need to create an account to play?</summary>
+            <p>
+              No. Our games require no account login or registration, and progress is kept locally
+              on your device.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I reset my local progress or manage ad preferences?</summary>
+            <p>
+              You can clear local progress anytime via <strong>Android Settings &gt; Apps &gt;
+              Storage &gt; Clear Data</strong>, and manage your Android Advertising ID under
+              <strong>Settings &gt; Google &gt; Ads</strong>. Full details for Color Sort Master 3D
+              are in our
+              <a href="https://nightloopstudios.github.io/color-sort-privacy/" style="color: #7dd3fc;">Privacy Policy</a>.
+            </p>
+          </details>
         </div>
       </section>
 
