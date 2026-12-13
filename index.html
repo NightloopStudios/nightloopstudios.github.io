@@ -1,11 +1,298 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Nightloop Studios</title>
-  </head>
-  <body>
-    <h1>Nightloop Studios</h1>
-    <p>Official developer page for Nightloop Studios Android games.</p>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nightloop Studios — Mobile &amp; Web Games</title>
+  <meta
+    name="description"
+    content="Official developer page for Nightloop Studios. Explore Color Sort Master 3D, closed testing updates, YouTube gameplay clips, and official legal policies."
+  />
+  <style>
+    :root {
+      --bg: #070914;
+      --surface: #11162b;
+      --surface-alt: #171e3a;
+      --text: #f4f7ff;
+      --muted: #a6b1d0;
+      --accent: #38bdf8;
+      --accent-2: #c084fc;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(192, 132, 252, 0.16), transparent 40%),
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 640px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.65rem;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #050814;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      margin: 2.5rem 0 1.1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+    }
+
+    .game-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .status {
+      font-size: 0.85rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: #c4b5fd;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 0.75rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .mini-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      padding: 1.15rem;
+    }
+
+    .mini-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .mini-card p,
+    .mini-card a {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .mini-card a {
+      color: #7dd3fc;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Nightloop Studios</div>
+      <nav>
+        <a href="#games">Games</a>
+        <a href="https://nightloopstudios.github.io/color-sort-privacy/">Privacy Policy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Web &amp; Mobile Games</span>
+        <h1>Where engaging games come to life.</h1>
+        <p>
+          Nightloop Studios builds colorful, fast-paced puzzle and mobile experiences
+          designed for smooth gameplay, clear player privacy, and regular updates.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#games">Explore Color Sort Master 3D</a>
+          <a class="btn btn-secondary" href="https://nightloopstudios.github.io/color-sort-privacy/">
+            View Privacy Policy
+          </a>
+        </div>
+      </section>
+
+      <section id="games">
+        <h2 class="section-title">Featured Game</h2>
+        <div class="card">
+          <div class="game-header">
+            <h3>Color Sort Master 3D</h3>
+            <span class="status">Closed Testing • v1.2</span>
+          </div>
+          <p style="color: var(--muted);">
+            Sort vibrant spheres and layered liquids into matching tubes across quick,
+            satisfying 3D puzzle levels with optional assists when the clock runs low.
+          </p>
+          <p class="meta">
+            Package: <code>com.nightloopstudios.colorsortmaster3d</code> • Build: v1.2 (versionCode 3)
+          </p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">Official Links &amp; Support</h2>
+        <div class="grid">
+          <div class="mini-card">
+            <h3>Privacy &amp; Legal</h3>
+            <p>
+              <a href="https://nightloopstudios.github.io/color-sort-privacy/">
+                Color Sort Master 3D Privacy Policy
+              </a>
+            </p>
+          </div>
+          <div class="mini-card">
+            <h3>YouTube Channel</h3>
+            <p>
+              <a href="https://youtube.com/shorts/PPoBLXC-Xi0?feature=share">
+                Watch Latest Gameplay Short (@NightloopstudiosGames)
+              </a>
+            </p>
+          </div>
+          <div class="mini-card">
+            <h3>Developer Contact</h3>
+            <p>
+              <a href="mailto:hk.nightloop@gmail.com">hk.nightloop@gmail.com</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Nightloop Studios. All rights reserved.</span>
+      <span>
+        <a href="https://nightloopstudios.github.io/color-sort-privacy/">Privacy Policy</a> ·
+        <a href="mailto:hk.nightloop@gmail.com">Contact</a>
+      </span>
+    </footer>
+  </div>
+</body>
 </html>
