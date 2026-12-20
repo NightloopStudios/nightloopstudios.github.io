@@ -166,6 +166,16 @@
       flex-direction: column;
     }
 
+    .game-cover {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 0.75rem;
+      border: 1px solid var(--border);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
     .game-header {
       display: flex;
       flex-wrap: wrap;
@@ -435,7 +445,7 @@
   <div class="container">
     <header>
       <div class="brand">
-        <img src="Logo.jpg" alt="Nightloop Studios logo" />
+        <img src="logo.jpg" alt="Nightloop Studios logo" />
         <span>Nightloop Studios</span>
       </div>
       <nav>
@@ -444,7 +454,7 @@
         <a href="#highlights">Highlights</a>
         <a href="#testing">Updates &amp; Testing</a>
         <a href="#faq">FAQ</a>
-        <a href="#block-puzzle-privacy">Block Puzzle Privacy</a>
+        <a href="#block-puzzle-privacy">Nightloop Blocks Privacy</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -474,6 +484,11 @@
         <h2 class="section-title">Featured Games</h2>
         <div class="games-grid">
           <div class="card">
+            <img
+              src="images/color-sort-master-3d.jpg"
+              alt="Color Sort Master 3D cover"
+              class="game-cover"
+            />
             <div class="game-header">
               <h3>Color Sort Master 3D</h3>
               <span class="status-live">Live on Google Play</span>
@@ -496,6 +511,11 @@
           </div>
 
           <div class="card">
+            <img
+              src="images/nightloop-blocks.jpg"
+              alt="Nightloop Blocks cover"
+              class="game-cover"
+            />
             <div class="game-header">
               <h3>Nightloop Blocks</h3>
               <span class="status-live">Live on Google Play</span>
@@ -523,6 +543,11 @@
         <h2 class="section-title">Upcoming Games</h2>
         <div class="games-grid">
           <div class="card">
+            <img
+              src="images/neon-merg.jpg"
+              alt="Neon Merge Blast 2048 cover"
+              class="game-cover"
+            />
             <div class="game-header">
               <h3>Neon Merge Blast 2048</h3>
               <span class="status-upcoming">Upcoming • In Production</span>
@@ -635,143 +660,4 @@
             <span class="status-alt">Last Updated: December 19, 2026</span>
           </div>
           <p>
-            Nightloop Studios respects your privacy. This notice describes how <strong>Nightloop Blocks</strong>
-            (<code>com.nightloopstudios.blockpuzzle</code>) handles information when you play the game.
-          </p>
-
-          <h4>1. Information We Collect &amp; Local Storage</h4>
-          <p>
-            Nightloop Blocks does not require account registration or collect personal details such as your
-            name, email address, or exact physical location directly through the game. High scores,
-            achievements, board settings, and local game state are stored on your device.
-          </p>
-
-          <h4>2. Advertising &amp; Third-Party Services</h4>
-          <p>
-            Google Mobile Ads (AdMob) and UMP consent components may process device identifiers,
-            app interaction events, diagnostic data, or approximate location according to Google's
-            policies to deliver ads, manage consent, and maintain stability.
-          </p>
-
-          <h4>3. Your Choices &amp; Data Controls</h4>
-          <p>
-            You can clear local game data anytime via <strong>Android Settings &gt; Apps &gt; Nightloop
-            Blocks &gt; Storage &gt; Clear Data</strong> (or uninstalling the app), and manage ad
-            personalization or reset your Advertising ID in your device's Google/system ad settings.
-          </p>
-
-          <h4>4. Contact Us</h4>
-          <p>
-            For privacy questions regarding Nightloop Blocks, contact Nightloop Studios at
-            <a href="mailto:hk.nightloop@gmail.com" style="color: #7dd3fc; text-decoration: none;">hk.nightloop@gmail.com</a>.
-          </p>
-        </div>
-      </section>
-
-      <section id="faq">
-        <h2 class="section-title">Frequently Asked Questions</h2>
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>Are Color Sort Master 3D and Nightloop Blocks live on Google Play?</summary>
-            <p>
-              Yes. Both <strong>Color Sort Master 3D</strong> and <strong>Nightloop Blocks</strong> are
-              published on Google Play and available to download using the links in the Featured Games
-              section above.
-            </p>
-          </details>
-          <details class="faq-item">
-            <summary>Why might I still see "App not available" on an old test link?</summary>
-            <p>
-              Old closed-testing opt-in links can show that message if your Play Store is signed into
-              a different account or cached an older test state. Use the live Google Play links above
-              instead.
-            </p>
-          </details>
-          <details class="faq-item">
-            <summary>How does Nightloop Blocks differ from Color Sort Master 3D?</summary>
-            <p>
-              <strong>Color Sort Master 3D</strong> focuses on sorting colorful spheres and layered
-              liquids into tubes, while <strong>Nightloop Blocks</strong> centers on fitting block shapes
-              onto a grid to clear lines and build combos.
-            </p>
-          </details>
-          <details class="faq-item">
-            <summary>When are Neon Merge Blast 2048 and Dragon Battle coming out?</summary>
-            <p>
-              Both <strong>Neon Merge Blast 2048</strong> and <strong>Dragon Battle</strong> are
-              currently in development at Nightloop Studios, with release windows to be announced
-              once milestones and testing are finalized.
-            </p>
-          </details>
-          <details class="faq-item">
-            <summary>Do I need to create an account to play?</summary>
-            <p>
-              No. Our games require no account login or registration, and progress is kept locally
-              on your device.
-            </p>
-          </details>
-          <details class="faq-item">
-            <summary>How do I reset my local progress or manage ad preferences?</summary>
-            <p>
-              You can clear local progress anytime via <strong>Android Settings &gt; Apps &gt;
-              Storage &gt; Clear Data</strong>, and manage your Android Advertising ID under
-              <strong>Settings &gt; Google &gt; Ads</strong>. See
-              <a href="https://nightloopstudios.github.io/color-sort-privacy/" style="color: #7dd3fc;">Color Sort Master 3D Privacy Policy</a>
-              and our <a href="#block-puzzle-privacy" style="color: #7dd3fc;">Nightloop Blocks Privacy Policy</a> section above.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section id="contact">
-        <h2 class="section-title">Official Links &amp; Support</h2>
-        <div class="grid">
-          <div class="mini-card">
-            <h3>Google Play Store</h3>
-            <p>
-              <a href="https://play.google.com/store/apps/details?id=com.nightloopstudios.blockpuzzle" target="_blank" rel="noopener">
-                Nightloop Blocks
-              </a>
-              ·
-              <a href="https://play.google.com/store/apps/details?id=com.nightloopstudios.colorsortmaster3d" target="_blank" rel="noopener">
-                Color Sort Master 3D
-              </a>
-            </p>
-          </div>
-          <div class="mini-card">
-            <h3>Privacy &amp; Legal</h3>
-            <p>
-              <a href="https://nightloopstudios.github.io/color-sort-privacy/">
-                Color Sort Master 3D Privacy Policy
-              </a>
-              ·
-              <a href="#block-puzzle-privacy">
-                Nightloop Blocks Privacy Policy
-              </a>
-            </p>
-          </div>
-          <div class="mini-card">
-            <h3>YouTube &amp; Contact</h3>
-            <p>
-              <a href="https://www.youtube.com/@NightloopstudiosGames" target="_blank" rel="noopener">
-                @NightloopstudiosGames
-              </a>
-              ·
-              <a href="mailto:hk.nightloop@gmail.com">hk.nightloop@gmail.com</a>
-            </p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <span>© 2026 Nightloop Studios. All rights reserved.</span>
-      <span>
-        <a href="https://nightloopstudios.github.io/color-sort-privacy/">Color Sort Privacy</a> ·
-        <a href="#block-puzzle-privacy">Nightloop Blocks Privacy</a> ·
-        <a href="mailto:hk.nightloop@gmail.com">Contact</a>
-      </span>
-    </footer>
-  </div>
-</body>
-</html>
+            Nightloop Studios respects your privacy. This notice describes how
